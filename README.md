@@ -1,5 +1,7 @@
 # DevTrack — Defect & Release Management Platform
 
+![DevTrack project cover](docs/branding/project-cover.svg)
+
 [![DevTrack CI](https://github.com/shyandilyagorentla/devtrack/actions/workflows/ci.yml/badge.svg)](https://github.com/shyandilyagorentla/devtrack/actions/workflows/ci.yml)
 
 A full-stack defect tracking and release management platform built with
